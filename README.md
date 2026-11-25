@@ -1,8 +1,8 @@
-# Resume Keyword Matcher
+# Resume JD Keyword Overlap
 
 Paste your resume and a job description, get an honest keyword-overlap analysis. One HTML file, no server, no tracking, no external dependencies. Works offline.
 
-**Live demo:** https://0xelitesystem.github.io/resume-keyword-matcher/
+**Live demo:** https://0xelitesystem.github.io/resume-jd-keyword-overlap/
 
 ## Use
 
@@ -58,8 +58,8 @@ One exception: if you click the theme toggle, your light or dark choice is saved
 ## Run locally
 
 ```bash
-git clone https://github.com/0xelitesystem/resume-keyword-matcher
-cd resume-keyword-matcher
+git clone https://github.com/0xelitesystem/resume-jd-keyword-overlap
+cd resume-jd-keyword-overlap
 ```
 
 Open `index.html` in any browser. Or serve the folder with `python -m http.server 8000` and visit http://localhost:8000/.
